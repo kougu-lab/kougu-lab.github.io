@@ -3,7 +3,7 @@ title: DIYの電動工具、最初にそろえるものは？必要なもの一�
 slug: diy-dendo-kogu-saisho-soroeru-yosanbetsu
 description: DIYではじめて電動工具をそろえる人向けに、最初に必要なものを一覧にして、予算別（約2万円・約5万円・約10万円）の総額を計算。インパクトドライバー・保護メガネ・電池と充電器・2台目以降の増やし方まで、メーカー公表値と価格確認日つきで整理します。
 date: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-20
 priceCheckedOn: "2026年12月3日"
 category: impact-drill
 type: comparison
@@ -239,6 +239,7 @@ TD173DRGXの電池と充電器を使い回し、震動ドライバドリル（HP
 | 板をまっすぐ長く切る | 丸ノコ | [丸ノコおすすめ比較](/articles/marunoko-osusume/) |
 | 表面を滑らかにする | サンダー | [サンダーおすすめ比較](/articles/sander-osusume/) |
 | 枝・古材・パイプを切る | レシプロソー（セーバソー） | [レシプロソーおすすめ比較](/articles/recipro-saw-osusume/) |
+| 金属を切る・サビや塗装を削る | ディスクグラインダー | [ディスクグラインダーおすすめ比較](/articles/disc-grinder-100mm-osusume-anzen/) |
 | コンクリートに穴をあける | 振動ドリル・ハンマドリル | [振動ドリルとハンマドリルの違い](/articles/shindo-drill-hammer-drill-chigai/) |
 
 どの工具を買う場合も、同じメーカーの同じシリーズの電池を使い回せるかが、総額を左右します。電池の互換は「[バッテリー互換とシリーズの選び方](/articles/battery-series-erabikata/)」、メーカー選びは「[マキタとHiKOKIどっちを選ぶ？](/articles/makita-hikoki-dochira/)」で扱っています。マキタの18V電池の容量違いは「[BL1860BとBL1830Bの違い](/articles/makita-18v-battery-bl1860b-bl1830b/)」にまとめました。
