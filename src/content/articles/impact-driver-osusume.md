@@ -3,7 +3,7 @@ title: インパクトドライバーおすすめ比較｜DIY向け6機種を締
 slug: impact-driver-osusume
 description: DIY向けインパクトドライバー6機種（マキタ TD173D・TD111D・MTD002D、HiKOKI WH36DD・FWH18DA・静音WHP12DB）を、最大締付トルク・重さ・バッテリーのシリーズ・本体と電池と充電器をそろえた1台目の総額で比較します。
 date: 2026-12-01
-updated: 2026-12-17
+updated: 2026-12-20
 priceCheckedOn: "2026年12月1日"
 category: impact-drill
 type: comparison
@@ -23,7 +23,7 @@ products:
     rating: 3.8
     spec: "18V（ライトバッテリ専用）／最大155N・m／0〜2,500min⁻¹／1.3kg／BL1820G×2・充電器・ケース付（メーカー公開値）"
     pros: ["最大155N・mで、DIY向けセットとしては締付トルクが大きい", "コーススレッドは22〜125mmに対応", "確認時点の販売元・出荷元はAmazon.co.jp"]
-    cons: ["ライトバッテリ専用で、マキタの18Vバッテリ（BL18xxB）や18V工具とは共用できない", "標準付属品にカーボンブラシがあり、定期的な交換を前提とした構造"]
+    cons: ["ライトバッテリ専用で、マキタの18Vバッテリ（BL18xxB）や18V工具とは共用できない", "標準付属品にカーボンブラシ（No.5）が含まれ、製品ページにブラシレスの表記は見当たらない"]
     affiliate:
       amazon: "B0CMC52CRD"
       rakuten: ""

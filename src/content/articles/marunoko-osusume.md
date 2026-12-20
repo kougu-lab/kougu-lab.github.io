@@ -3,7 +3,7 @@ title: 丸ノコおすすめ比較｜コード式・充電式のDIY向け165mm�
 slug: marunoko-osusume
 description: DIY向けの丸ノコ（丸のこ）を、HiKOKI FC6MA3・マキタ M565（コード式）、HiKOKI FC1806DA・マキタ HS631D（充電式）で比較。刃径・最大切込み深さ・重さ・バッテリーの互換と、電池や充電器まで含めた1台目の総額で選び方を整理します。
 date: 2026-12-01
-updated: 2026-12-17
+updated: 2026-12-20
 priceCheckedOn: "2026年12月1日"
 category: saw-cutting
 type: comparison
@@ -41,7 +41,7 @@ products:
     rating: 4.0
     spec: "FC1806DAの本体のみ。電池・充電器・ケース別売（メーカー公開値）"
     pros: ["HiKOKIの18V電池・充電器をすでに持っていれば本体だけで買い足せる", "確認時点（セール中）の価格では(BG)セットより約1万円安い"]
-    cons: ["電池と充電器がないと使えない", "マルチボルト電池（約1kg）を付けると全体が重くなる"]
+    cons: ["電池と充電器がないと使えない", "BSL36B18X（1,020g）のような大容量のマルチボルト電池を付けると、全体が重くなる"]
     affiliate:
       amazon: "B09QXCCNHM"
       rakuten: ""
