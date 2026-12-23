@@ -3,7 +3,7 @@ title: インパクトドライバーとドリルドライバーの違い｜DIY�
 slug: impact-driver-drill-driver-chigai
 description: 違いは打撃とクラッチ。長いビスやウッドデッキならインパクトドライバー、家具の組み立てや穴あけならドリルドライバーが向きます。音、チャック、2台そろえる総額も比較。
 date: 2026-12-01
-updated: 2026-12-23
+updated: 2026-12-24
 priceCheckedOn: "2026年12月1日"
 category: impact-drill
 type: comparison
@@ -84,7 +84,7 @@ quickPicks:
     reason: インパクトドライバー。2×4材・ウッドデッキに長いビスを打ち込める。電池2個・充電器付き。コーススレッドの対応長さはメーカーの公表なし
   - label: マキタ10.8Vの電池と充電器がある人の2台目
     product: 5
-    reason: 本体のみ。電池と充電器がないと使えない。セット品より約1.6万円安かった（確認時点）
+    reason: 本体のみ。スライド式の電池と充電器がないと使えない（差込み式とBL1050Bは不可）。セット品より約1.6万円安かった（確認時点）
 flow:
   title: 最初に買うならどっち？
   start: q1

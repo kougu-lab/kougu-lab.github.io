@@ -3,7 +3,7 @@ title: 電動サンダーおすすめ比較｜オービタルとランダムオ�
 slug: sander-osusume
 description: 電動サンダーを、マキタ BO3710（仕上サンダ）・BO5041、HiKOKI SV13YB（ランダム）、充電式のマキタ BO480D・HiKOKI SV1813DAで比較。四角パッドと丸パッドの違い、回転数、振動3軸合成値、集じん、バッテリーの互換と総額から選び方を整理します。
 date: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-24
 priceCheckedOn: "2026年12月1日"
 category: sander-polish
 type: comparison
@@ -93,7 +93,7 @@ flow:
   title: あなたに合うサンダーはどれ？
   start: q1
   nodes:
-    q1: { q: "マキタかHiKOKIの18V電池と充電器をすでに持っている？", options: [{ label: "マキタ18Vを持っている", next: r_bo480 }, { label: "HiKOKI 18V・マルチボルトを持っている", next: r_sv18 }, { label: "持っていない", next: q2 }] }
+    q1: { q: "マキタかHiKOKIの18V電池と充電器をすでに持っている？（型番の末尾がGのライトバッテリは数えない）", options: [{ label: "マキタ18Vを持っている", next: r_bo480 }, { label: "HiKOKI 18V・マルチボルトを持っている", next: r_sv18 }, { label: "持っていない", next: q2 }] }
     q2: { q: "古い塗装をはがすなど、削る量が多い作業が中心？", yes: q3, no: r_bo3710 }
     q3: { q: "回転数を変えて、粗削りから仕上げまで1台でこなしたい？", yes: r_bo5041, no: r_sv13 }
     r_bo480: { result: "マキタ BO480DZ（本体のみ）", product: 4, text: "小物や家具の部分的な研磨向け。パッドが小さいので、広い面には時間がかかります。" }
