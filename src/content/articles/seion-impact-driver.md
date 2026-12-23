@@ -98,7 +98,7 @@ flow:
   start: q1
   nodes:
     q1: { q: "家具の組み立てや下穴あけが中心で、長いコーススレッドはあまり打たない？", yes: r_df, no: q2 }
-    q2: { q: "手持ちの電池は？（マキタの型番の末尾がGのライトバッテリだけなら「持っていない」）", options: [{ label: "HiKOKI 18V・マルチボルト", next: r_whp18 }, { label: "マキタ18V", next: r_ts }, { label: "持っていない", next: r_whp12 }] }
+    q2: { q: "手持ちの電池は？（マキタの型番の末尾がGのライトバッテリだけ、またはHiKOKIのBSL3640MVT・BSL3640MVBT・BSL3620・BSL3625・BSL3626・BSL3660だけなら「持っていない」）", options: [{ label: "HiKOKI 18V・マルチボルト", next: r_whp18 }, { label: "マキタ18V", next: r_ts }, { label: "持っていない", next: r_whp12 }] }
     r_df: { result: "ドライバドリル（マキタ DF333D）", product: 5, text: "打撃機構がないので、ねじが固くなっても打撃音は出ません。騒音値は公表されていないため、数値では比べられません。" }
     r_whp18: { result: "HiKOKI WHP18DA(NN)（本体のみ）", product: 2, text: "メーカー公表70dB。従来の蓄電池（BSL3620/3625/3626/3660およびBSL14XXシリーズ）は使えないとメーカーが注記しているので、型番を確認してください。マルチボルトでもBSL3640MVT・BSL3640MVBTは使えません。" }
     r_ts: { result: "マキタ TS141DZ（本体のみ）", product: 3, text: "メーカー公表約77dB、最大40N・m。マキタ18Vの電池（BL1860Bなど）で動きます。" }
