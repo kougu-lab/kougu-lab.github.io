@@ -83,7 +83,7 @@ quickPicks:
   - label: コンセントがあり安く
     product: 1
     reason: 確認時点（セール中）の価格では約1.0万円と、最も安く始められるコード式
-  - label: HiKOKI 18V電池がある
+  - label: HiKOKI 18Vの電池と充電器がある
     product: 4
     reason: 本体だけで買い足せて、確認時点（セール中）の価格で約1.2万円
   - label: 厚い材料・45°切りが多い
@@ -97,7 +97,9 @@ flow:
   start: q1
   nodes:
     q1: { q: "HiKOKIかマキタの18V電池と充電器をすでに持っている？", options: [{ label: "HiKOKI 18V・マルチボルトを持っている", next: r_nn }, { label: "マキタ18Vを持っている", next: q_mk }, { label: "持っていない", next: q2 }] }
-    q_mk: { q: "厚めの材料や45°の斜め切りを多くする？", yes: r_hs, no: r_cord }
+    q_mk: { q: "厚めの材料や45°の斜め切りを多くする？", yes: r_hs, no: q_mk2 }
+    q_mk2: { q: "作業場所にコンセントがある？", yes: r_cord, no: r_mknc }
+    r_mknc: { result: "マキタ HS631DZS（本体のみ） / HiKOKI FC1806DA(BG)", product: [5, 3], text: "手持ちのマキタ18V電池を使うなら、この記事の機種ではHS631DZSです（本体のみで約3.8万円、2026年12月1日確認）。費用を抑えるなら電池・充電器付きのFC1806DA(BG)で約2.2万円（同日、セール中）ですが、マキタの電池は使えません。" }
     q2: { q: "作業場所にコンセントがある？", yes: r_cord, no: r_bg }
     r_nn: { result: "HiKOKI FC1806DA(NN)（本体のみ）", product: 4, text: "確認時点（セール中）の価格で約1.2万円。18V（BSL18XX）とマルチボルト（残量表示付き）の電池が使えます。" }
     r_hs: { result: "マキタ HS631DZS（本体のみ）", product: 5, text: "最大切込み深さ66mm（90°）・46mm（45°）。厚めの材料や45°の斜め切りを多くする人向けです。" }
@@ -273,6 +275,7 @@ A. スイッチを離したあと、刃の回転を早く止める機能です�
 - 今回の4機種（5商品）はすべて刃径165mmで、最大切込み深さは90°時57mm（HS631Dのみ66mm）でした。2×4材の45°切りは、45°時38mmの機種ではぎりぎりです。
 - 確認時点の価格では、コード式の[FC6MA3](amazon:B07JGDW9H5)が約1.0万円（セール中）と最も安く始められます。
 - 充電式は、同じシリーズの電池と充電器を持っていれば本体のみで済み、[HiKOKI FC1806DA(NN)](amazon:B09QXCCNHM)なら約1.2万円（セール中）でした。
+- コンセントがなく電池も持っていないなら、電池1個・充電器付きの[HiKOKI FC1806DA(BG)](amazon:B09QX5BCQM)で約2.2万円（セール中）でした。
 - 丸ノコはキックバックの危険がある工具です。保護メガネ、材料の固定、電源を切ってからの刃の交換を必ず守ってください。
 
 関連記事：[丸ノコの安全な使い方と必要なもの](/articles/marunoko-anzen-tsukaikata/)／[電動工具のバッテリー互換とシリーズの選び方](/articles/battery-series-erabikata/)／[インパクトドライバーおすすめ比較](/articles/impact-driver-osusume/)

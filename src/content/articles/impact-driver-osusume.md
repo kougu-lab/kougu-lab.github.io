@@ -299,6 +299,7 @@ A. 静音タイプは打撃音を抑えた設計ですが、無音ではあり�
 
 ## まとめ
 
+- 迷ったら、家具や棚づくりまでなら[FWH18DA](amazon:B09RZPV3S9)、ウッドデッキも作る人や、マキタの工具をそろえていく人は[TD173D](amazon:B0BXS89BYW)です。
 - 1台目の総額は、確認時点でHiKOKI FWH18DAの約1.4万円からHiKOKI WHP12DBの約4.8万円まで、約3.5倍の開きがありました。
 - パワー重視なら[WH36DD](amazon:B0F5QC2KPV)（200N・m）と[TD173D](amazon:B0BXS89BYW)（180N・m）、軽さなら[TD111D](amazon:B01LBVSCZQ)（0.97kg）、音を抑えたいなら[WHP12DB](amazon:B0GNMKQSZM)が候補です。
 - MTD002Dはライトバッテリ専用で、マキタの18V工具と電池を共用できない点に注意してください。
