@@ -3,7 +3,7 @@ title: 電動工具は「本体のみ」と「セット」どっちが得？電�
 slug: honntai-nomi-set-dochira-sogaku
 description: 充電式電動工具の「本体のみ」＋電池＋充電器と、電池付きセットを、確認時点のAmazon価格で総額比較。マキタTD173D・TD157D、HiKOKI FWH18DA・WH36DDの例で、セットが安い場合と本体のみが安い場合の見分け方を、計算式つきで整理します。
 date: 2026-12-03
-updated: 2026-12-24
+updated: 2026-12-25
 priceCheckedOn: "2026年12月3日"
 category: battery-series
 type: comparison
@@ -101,7 +101,7 @@ quickPicks:
   - label: 1台目で電池2個を使いたい（TD173Dの例）
     product: 1
     reason: 確認時点（12月3日）の価格で、セット47,219円が、バラの58,649円より11,430円低い（ケース付き）
-  - label: 電池・充電器をすでに持っている（2台目）
+  - label: マキタ18Vの電池と充電器をすでに持っている（2台目）
     product: [2, 6]
     reason: 確認時点で本体のみは15,192円〜19,596円。セットとの差は27,623円〜41,770円。型番の末尾がGのライトバッテリは使えない
   - label: 電池1個で足りる
