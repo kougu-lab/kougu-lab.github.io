@@ -96,7 +96,7 @@ export function contactBlock() {
 // 価格の前に確認日を付ける。「セール中」は確認した日の話なので「セール価格」にする。
 function datedPrice(price, checkedOn) {
   const m = /^\d+年(\d+)月(\d+)日$/.exec(checkedOn || "");
-  if (!price || !m || /確認|参考価格/.test(price)) return price;
+  if (!price || !m || /確認|参考価格|希望小売価格|標準小売価格|公式/.test(price)) return price;
   return `${m[1]}/${m[2]}のAmazonで${price.replace("（セール中）", "（セール価格）")}`;
 }
 
