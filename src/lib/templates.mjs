@@ -93,7 +93,14 @@ export function contactBlock() {
 }
 
 // ---- 商品カード ------------------------------------------------------
-export function productCard(p, rank) {
+// 価格の前に確認日を付ける。「セール中」は確認した日の話なので「セール価格」にする。
+function datedPrice(price, checkedOn) {
+  const m = /^\d+年(\d+)月(\d+)日$/.exec(checkedOn || "");
+  if (!price || !m || /確認|参考価格/.test(price)) return price;
+  return `${m[1]}/${m[2]}のAmazonで${price.replace("（セール中）", "（セール価格）")}`;
+}
+
+export function productCard(p, rank, priceCheckedOn = "") {
   const amazon = amazonUrl(p.affiliate?.amazon, p.name);
   const rakuten = rakutenUrl(p.affiliate?.rakuten);
   const stars =
@@ -144,7 +151,7 @@ export function productCard(p, rank) {
     <h3 class="pc-name">${esc(p.name)}</h3>
     ${
       stars || p.price
-        ? `<div class="pc-meta">${stars}${p.price ? ` <span class="price">${esc(p.price)}</span>` : ""}</div>`
+        ? `<div class="pc-meta">${stars}${p.price ? ` <span class="price">${esc(datedPrice(p.price, priceCheckedOn))}</span>` : ""}</div>`
         : ""
     }
     ${
@@ -177,7 +184,7 @@ export function comparisonTable(products, priceCheckedOn = "") {
         : "—";
       return `<tr>
   <td class="ct-name">${esc(p.name)}</td>
-  <td>${esc(p.price || "—")}</td>
+  <td>${esc(datedPrice(p.price, priceCheckedOn) || "—")}</td>
   <td>${p.rating != null ? esc(p.rating) : "—"}</td>
   <td>${esc(p.spec || "—")}</td>
   <td>${link}</td>
