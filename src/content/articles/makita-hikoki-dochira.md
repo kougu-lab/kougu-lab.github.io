@@ -82,7 +82,7 @@ chart:
       value: 100125
       display: "約10.0万円"
       highlight: false
-  caption: "3台そろえた総額は、確認時点ではHiKOKIの組み合わせのほうが大幅に低くなりました。ただし差の多くは丸ノコの価格差で、マキタ側のHS631Dは切込み深さ66mm・ブラシレスモータの上位機、HiKOKI側のFC1806DAは57mmのDIY向けモデルです。HiKOKI側はセール価格を含みます。"
+  caption: "3台そろえた総額は、確認時点ではHiKOKIの組み合わせのほうが大幅に低くなりました。ただし丸ノコだけで約2.7万円の差があり、マキタ側のHS631Dは切込み深さ66mm・ブラシレスモータの上位機、HiKOKI側のFC1806DAは57mmのDIY向けモデルです。HiKOKI側はセール価格を含みます。"
   note: "※2026年12月1日時点のAmazon.co.jp価格の合計（HiKOKIの4商品はブラックフライデーセール中）。丸ノコはマキタHS631DZS・HiKOKI FC1806DA(NN)、サンダーはマキタBO480DZ・HiKOKI SV1813DA(NN)の本体のみ。性能の格が同じ機種どうしの比較ではありません。"
 quickPicks:
   - label: DIY向けの入門セット
