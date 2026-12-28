@@ -3,7 +3,7 @@ title: 電動工具のバッテリー互換とシリーズの選び方｜マキ�
 slug: battery-series-erabikata
 description: 充電式電動工具のバッテリーはどこまで使い回せるのか。マキタ18V・18Vライトバッテリ・10.8V、HiKOKIの18Vとマルチボルト（36V/18V）の互換関係をメーカー公表の対応表で整理し、セット品とバラ買いの総額、2台目以降の費用を試算します。
 date: 2026-12-01
-updated: 2026-12-25
+updated: 2026-12-28
 priceCheckedOn: "2026年12月1日"
 category: battery-series
 type: comparison
@@ -239,7 +239,7 @@ Amazonで「マキタ バッテリー」などと検索すると、上位に純�
 
 :::
 
-冬の車庫での充電は、[マキタの18Vバッテリーは冬の車庫で充電してよい？](/articles/makita-18v-battery-winter-charging-temperature-check/)で、取扱説明書の温度の条件を読んでいます。
+冬の車庫での充電は、[マキタの18Vバッテリーは冬の車庫で充電してよい？](/articles/makita-18v-battery-winter-charging-temperature-check/)で、公式FAQの温度の条件を紹介しています。
 
 ## つまずきポイント
 
