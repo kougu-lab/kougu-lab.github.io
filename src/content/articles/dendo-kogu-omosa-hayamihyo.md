@@ -3,7 +3,7 @@ title: 電動工具の重さ早見表｜インパクトは何kg？電池別に�
 slug: dendo-kogu-omosa-hayamihyo
 description: マキタの18Vインパクトは6.0Ah電池付きで1.4〜1.5kg、10.8VのTD111Dは1.5Ah電池で0.97kg。ドリルドライバー・丸ノコ・レシプロソーの重さも、どの電池を付けた値かをそえてメーカー公表値でまとめ、電池で何kg変わるか、軽くする方法と落ちる力まで整理します。
 date: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-28
 category: impact-drill
 type: guide
 tags: [重さ, インパクトドライバー, 丸ノコ, レシプロソー, バッテリー]
@@ -137,7 +137,7 @@ flow:
 | HiKOKI WH36DD（36V） | 1.6kg | BSL36A18BX | 200N・m |
 | HiKOKI WHP18DA（18V・静音） | 1.7kg | BSL36A18X | 33N・m |
 
-静音タイプやソフトインパクトは、打ち方の仕組みが違うので、トルクの数字はほかと同じ物差しで比べられません。静かさで選ぶ場合は[静音インパクトドライバー比較](/articles/seion-impact-driver/)をご覧ください。性能と総額は[インパクトドライバーおすすめ比較](/articles/impact-driver-osusume/)、上位2機種は[TD173DとWH36DDの比較](/articles/td173d-wh36dd-docchi/)で扱っています。TD175Dの公表値は[マキタの製品ページ](https://www.makita.co.jp/product/detail/?model=TD175D)で確認できます。
+静音タイプやソフトインパクトは、打ち方の仕組みが違うので、トルクの数字はほかと同じ物差しで比べられません。静かさで選ぶ場合は[静音インパクトドライバー比較](/articles/seion-impact-driver/)をご覧ください。性能と総額は[インパクトドライバーおすすめ比較](/articles/impact-driver-osusume/)、上位2機種は[TD173DとWH36DDの比較](/articles/td173d-wh36dd-docchi/)で扱っています。TD175Dの公表値は、マキタ公式サイトのTD175Dの製品ページで確認できます。
 
 <!-- FIGURE -->
 
@@ -208,14 +208,14 @@ flow:
 
 ### マキタ：同じ工具で電池を替えた公表値
 
-電池単体の重さは、日本の公式資料では確認できませんでした。代わりに、電池ごとの工具の重さを載せた説明書があります。
+電池単体の重さは、日本の公式資料では確認できませんでした。代わりに、電池ごとの工具の重さを製品ページに載せている機種があります。
 
-| 電池 | インパクトレンチ TW1005D |
+| 電池 | インパクトドライバー TD111D（10.8V） |
 |---|---|
-| BL1815N・BL1820B（1.5・2.0Ah） | 3.8kg |
-| BL1830B・BL1850B・BL1860B（3.0・5.0・6.0Ah） | 4.1kg |
+| BL1015（1.5Ah） | 0.97kg |
+| BL1040B（4.0Ah） | 1.1kg |
 
-差は**0.3kg**（計算）です。これは[TW1005Dの取扱説明書](https://www.makita.co.jp/product/files/881K85-9.pdf)の値で、インパクトドライバーの公表値ではありません。この表では、3.0Ahと6.0Ahの重さは同じ表示です。10.8VのTD111Dは、BL1015で0.97kg、BL1040Bで1.1kg（差は約0.1kg、計算）です。
+差は**約0.1kg**（計算）です。マキタ公式サイトのTD111Dの製品ページの値です（2026年12月28日確認）。18Vの機種でも、容量の大きい電池ほど重くなる傾向ですが、電池ごとの重さは、使う工具の製品ページか取扱説明書で確かめてください。
 
 ## 上向き・長い時間・片手で使うとき
 
@@ -279,4 +279,4 @@ A. 90mmまでのビスなら、0.97kgのTD111Dが候補です。長いビスや�
 - 丸ノコは「のこ刃除く」の有無がそろっていないので、数字だけで順位を付けない
 - 軽くすると、力か、電池の持ちが減る
 
-※重さと仕様は、マキタ・HiKOKIの公式製品ページと取扱説明書（2026年12月23日確認）です。出典：[マキタ](https://www.makita.co.jp/)の各型番の製品ページ・取扱説明書、HiKOKIの電池ページ（[BSL1820M](https://www.hikoki-powertools.jp/products/powertools/battery/bsl1820m/bsl1820m.html)・[BSL36A18X](https://www.hikoki-powertools.jp/products/powertools/battery/bsl36a18x/bsl36a18x.html)・[BSL36B18X](https://www.hikoki-powertools.jp/products/powertools/battery/bsl36b18x/bsl36b18x.html)）と各工具の製品ページ。
+※重さと仕様は、マキタ・HiKOKIの公式製品ページ（2026年12月23日確認。TD111Dは12月28日）です。出典：マキタ公式サイトの各型番の製品ページ、HiKOKIの電池ページ（[BSL1820M](https://www.hikoki-powertools.jp/products/powertools/battery/bsl1820m/bsl1820m.html)・[BSL36A18X](https://www.hikoki-powertools.jp/products/powertools/battery/bsl36a18x/bsl36a18x.html)・[BSL36B18X](https://www.hikoki-powertools.jp/products/powertools/battery/bsl36b18x/bsl36b18x.html)）と各工具の製品ページ。
