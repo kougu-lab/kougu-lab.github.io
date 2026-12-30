@@ -271,6 +271,6 @@ A. 確認できません。この記事の価格は2026年12月1日（ブラッ�
 - マキタMDF003Dはライトバッテリ専用、HiKOKI FDS12DALは10.8V電池で、どちらもそれぞれのメーカーの18V工具とは電池を共用できません。
 - 2台目以降を考えるなら、HiKOKI 18V（FDS18DA＋丸ノコ本体で約2.5万円）のように、同じシリーズで本体のみを買い足すと費用を抑えられます。
 
-関連記事：[インパクトドライバーとドリルドライバーの違い](/articles/impact-driver-drill-driver-chigai/)／[丸ノコおすすめ比較](/articles/marunoko-osusume/)／[電動工具のバッテリー互換とシリーズの選び方](/articles/battery-series-erabikata/)
+関連記事：[マキタ DF487DとDF484Dはどっち？](/articles/makita-df487d-vs-df484d-docchi/)／[インパクトドライバーとドリルドライバーの違い](/articles/impact-driver-drill-driver-chigai/)／[丸ノコおすすめ比較](/articles/marunoko-osusume/)／[電動工具のバッテリー互換とシリーズの選び方](/articles/battery-series-erabikata/)
 
 ※仕様は各メーカーの公式サイトの公開値（2026年12月1日確認）、電力量は編集部の計算で、当サイトによる測定値ではありません。価格は2026年12月1日時点のAmazon.co.jpの目安で、一部はブラックフライデーセール中の価格です。価格・仕様・セット内容は変動するため、購入前に各販売ページとメーカー公式サイトでご確認ください。
