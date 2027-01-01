@@ -3,7 +3,7 @@ title: マキタ18VバッテリーBL1860BとBL1830Bの違い｜容量・充電�
 slug: makita-18v-battery-bl1860b-bl1830b
 description: マキタ18Vバッテリー（BL1860B・BL1850B・BL1830B・BL1820B）の違いを、メーカー公表の容量・充電時間・標準小売価格から整理。1Whあたりの価格や、買い足す本数の考え方を、計算式つきで解説します。
 date: 2026-12-03
-updated: 2026-12-28
+updated: 2027-01-02
 priceCheckedOn: "2026年12月3日"
 category: battery-series
 type: comparison
@@ -220,6 +220,8 @@ DC18RFでは、BL1860BとBL1850Bのフル充電がどちらも約40分で、容�
 :::
 
 手持ちの電池が増えてきたら、当サイトの運営者が自作した Excel の[工具・バッテリー台帳の無料版（工具8台・バッテリー4本まで）](https://shushi-labo.booth.pm/items/9275333)に、型番の容量と購入日を控えておけます。保証の期限と、工具ごとに使える電池も一覧になります。
+
+マキタの通常の18V電池で動く空気入れもあります。車のタイヤか自転車かでの選び方は、[MP180DとMP181Dの違い](/articles/makita-mp180d-vs-mp181d-docchi/)にまとめています。
 
 <!-- AD -->
 
